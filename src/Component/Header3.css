@@ -1,0 +1,38 @@
+.main_header{
+  background-color: white;
+  height: 13vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+.logo img{
+    width: 150%;
+    height: 110%;
+  }
+.search_section{
+  display: flex;
+  gap: 10px;
+  width: 50%;
+}
+.search_section input{
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+.search{
+  padding: 10px 15px;
+  background-color: orange;
+  border-radius: 2px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+.right_menu{
+  display: flex;
+  gap: 20px;
+  font-size: large;
+  cursor: pointer;
+}

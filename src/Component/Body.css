@@ -1,0 +1,106 @@
+.main {
+  width: 100%;
+  position: relative;
+}
+
+.bg_image img {
+  width: 100%;
+  height: 90vh;
+  display: block;
+}
+.overlay {
+display: flex;
+gap: 20px;
+align-items: flex-start;
+width: 85%;
+margin: auto;
+position: absolute;
+top: 20px;
+left: 0;
+right: 0;
+}
+.container.left {
+ width: 220px;
+background: white;
+padding: 15px;
+border-radius: 6px;
+  
+}
+.container.left p{
+margin-bottom: 10px;
+font-size: 14px;
+color: black;
+cursor: pointer;
+}
+
+.container.left p:hover {
+  background-color: orange;
+}
+.middle_Container {
+width: 600px;
+height: 60vh;
+display: flex;
+align-items: center;
+justify-content: space-between;
+background: white;
+padding: 10px;
+border-radius: 6px;
+}
+
+.image_Wrapper {
+  width: 600px;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image_Wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.arrow {
+  background-color: transparent;
+  color: black;
+  border: none;
+  padding: 1px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.arrow:hover {
+  background-color: white;
+  color:orange;
+}
+.right_Container{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.right_Top{
+  background-color: white;
+  width: 200px;
+  height: 160px;
+  padding: 15px;
+  border-radius: 2px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  cursor: pointer;
+}
+.call{
+  font-size: 14px;
+  font-weight: bold;
+}
+.sel{
+  font-size: 14px;
+  font-weight: bold;
+}
+.right_Top p{
+  font-size: 13px;
+}
+.jumia_Force img{
+  width: 100%;
+  height: auto;
+}
